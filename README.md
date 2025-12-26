@@ -1,11 +1,11 @@
-# 🚕 Taxi Trip API – Week 6 Homework
+#  Taxi Trip API – Week 6 Homework
 
 This project is a **FastAPI-based RESTful API** developed for the Week 6 homework assignment.  
 The API allows authenticated users to insert taxi trip records **one at a time** into a PostgreSQL database and allows public users to retrieve recent trip records.
 
 ---
 
-## 🎯 Objective
+##  Objective
 
 The API fulfills the following requirements:
 
@@ -19,7 +19,7 @@ The API fulfills the following requirements:
 
 ---
 
-## 🗂 Project Structure
+##  Project Structure
 
 week6_homework_fastapi/
 ├── routers/
